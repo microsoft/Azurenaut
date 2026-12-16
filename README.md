@@ -1,5 +1,11 @@
 # Project
 
+## Foundry guides
+
+- [Fleet operations with Foundry A2A](foundry/A2A-Fleet-Manager/README.md) -
+  a multipage walkthrough for two prompt agents, authorization tests, fleet pilot
+  boundaries, and an optional inspection/equipment evidence specialist.
+
 ## Workshops
 
 - [GitHub Copilot for Azure technical series](workshops/github-copilot-azure/README.md) -
